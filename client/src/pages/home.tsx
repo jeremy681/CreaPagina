@@ -4,7 +4,7 @@ import { products } from "@/lib/products";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { ArrowRight, CheckCircle2, Truck, ShieldCheck, Box, MessageSquare } from "lucide-react";
-import heroImage from "@assets/generated_images/cinematic_motorcycle_rider_on_track.png";
+import heroVideo from "@assets/indumentaria (1)_1764539248734.mp4";
 
 export default function Home() {
   const featuredProducts = products.filter(p => p.featured).slice(0, 3);
@@ -13,11 +13,14 @@ export default function Home() {
     <Layout>
       {/* Hero Section */}
       <section className="relative h-[80vh] md:h-[700px] flex items-center overflow-hidden bg-primary">
-        {/* Background Image with Overlay */}
+        {/* Background Video with Overlay */}
         <div className="absolute inset-0 z-0">
-          <img 
-            src={heroImage} 
-            alt="Motorcycle Rider Track" 
+          <video
+            src={heroVideo}
+            autoPlay
+            loop
+            muted
+            playsInline
             className="w-full h-full object-cover opacity-60"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/50 to-transparent" />
