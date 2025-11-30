@@ -1,0 +1,202 @@
+Crea un sitio web completo B2B para [NOMBRE DE TU EMPRESA], especializado en indumentaria técnica para motociclistas, orientado exclusivamente a distribuidores y negocios del sector. El sitio NO debe mostrar precios, solo productos, especificaciones y contacto comercial. Debe incluir una página principal y una página independiente de catálogo para mostrar los artículos (guantes, chaquetas, pantalones, etc.), tal como se listan en el documento adjunto.
+
+El sitio debe construirse con React, componentes funcionales con hooks, y Tailwind CSS, siguiendo un diseño modular, limpio, profesional y 100% responsive.
+
+Descripción del Negocio
+
+Marca de equipamiento para motociclistas enfocada en ventas al por mayor. Ofrece productos certificados: guantes, chaquetas, pantalones y otros accesorios de protección. El objetivo principal del sitio es permitir que distribuidores encuentren los productos, vean especificaciones técnicas y soliciten pedidos mediante contacto directo.
+
+Tipo de negocio: B2B – Indumentaria de Moto.
+
+Estructura del Diseño Base
+
+Usa una estructura profesional estilo catálogo B2B:
+
+Header
+
+Logo a la izquierda
+
+Menú: Inicio, Catálogo, Sobre Nosotros, Contacto B2B
+
+Botón CTA: "Solicitar Lista de Precios"
+
+Hero (Página Principal)
+
+Imagen de un motociclista o equipamiento profesional
+
+Título fuerte, estilo B2B:
+"Equipamiento Certificado para Distribuidores"
+
+Subtítulo:
+"Guantes, chaquetas y pantalones para motociclistas con estándares europeos."
+
+Botones CTA:
+
+Ver Catálogo
+
+Solicitar Cotización
+
+Sección Catálogo Destacado (Home)
+
+Grid de 3 o 6 productos destacados
+
+Cada card incluye:
+
+Foto
+
+Código del artículo (ej: SE-9003-GLV)
+
+Tipo de producto (Guante, Chaqueta, Pantalón)
+
+Botón: "Ver Detalles" → que lleve a la página Catálogo
+
+Página Independiente: CATÁLOGO
+
+Crea una página completa llamada /catalogo con:
+
+Grid amplio de productos
+
+Filtros por categoría:
+
+Guantes
+
+Chaquetas
+
+Pantalones
+
+Cada producto debe mostrar:
+
+Imagen
+
+Código (desde el PDF)
+
+Tipo de prenda
+
+Tallajes disponibles (S, M, L, XL)
+
+Botón CTA: "Consultar disponibilidad"
+
+(No incluir precios)
+
+Sección “Por qué elegirnos”
+
+4 beneficios:
+
+Certificaciones europeas
+
+Producción en serie para distribuidores
+
+Stock constante
+
+Envíos internacionales
+
+Contacto B2B
+
+Formulario completo para distribuidores
+
+Botón grande de WhatsApp Business
+
+Dirección, email comercial y horarios
+
+Footer
+
+Logotipo
+
+Links principales
+
+Redes sociales
+
+Información legal y política de privacidad
+
+Paleta de colores (Estilo Moto / Industrial)
+
+Color Primario: #111111 (negro industrial)
+
+Color Secundario: #D32F2F (rojo sport)
+
+Texto Principal: #0F172A
+
+Texto Secundario: #64748B
+
+Fondo Claro: #F8FAFC
+
+Tarjetas: #FFFFFF
+
+Hover Primario: #B71C1C
+
+Estilo general
+
+Look profesional, moderno y robusto, orientado a distribuidores
+
+Uso de tipografía Inter
+
+Imágenes de Unsplash relacionadas con:
+
+motorcycle gear, biker gloves, motorcycle jackets, moto apparel
+
+Layout en grid 12 columnas
+
+Cards con sombras suaves y borde sutil
+
+Componentes específicos
+Productos (desde el PDF)
+
+Genera los productos basados en el documento adjunto, por ejemplo:
+
+SE-9003-GLV (Guantes)
+
+SE-3001-LS1 (Chaqueta)
+
+SE-5050-JKT (Chaqueta)
+
+SE-8103-TRO (Pantalón)
+
+etc.
+
+(El catálogo debe incluir TODOS los códigos del PDF como elementos del grid)
+
+Cada ítem debe mostrar:
+
+Código del artículo
+
+Categoría (detectada por GLV, JKT, TRO, LS1, etc.)
+
+Talles (usar columnas del PDF: S, M, L, XL)
+
+Funcionalidades adicionales
+
+Página /catalogo incluida en el router
+
+Lazy loading de imágenes
+
+SEO básico para B2B
+
+Schema para negocio/brand
+
+WhatsApp Business con click-to-chat
+
+No mostrar precios
+
+Notas técnicas
+
+React + Hooks (useState, useEffect)
+
+Tailwind CSS para todo el diseño
+
+Componentes reutilizables:
+
+Header
+
+Hero
+
+CardProducto
+
+GridProductos
+
+Footer
+
+Página Catálogo
+
+Diseño responsive (mobile first)
+
+Accesibilidad AA
