@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X, Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import logoImage from "@assets/image_1764537774220.png";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
@@ -21,7 +22,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
           {/* Logo */}
           <Link href="/">
             <a className="flex items-center gap-2 font-bold text-xl md:text-2xl tracking-tighter text-primary">
-              <span className="text-secondary">NIGHT</span>RACCON
+              <img src={logoImage} alt="NIGHTRACCON" className="h-10 w-10 object-contain rounded-sm" />
+              <span><span className="text-secondary">NIGHT</span>RACCON</span>
             </a>
           </Link>
 
@@ -97,8 +99,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             
             {/* Brand */}
             <div className="space-y-4">
-              <div className="font-bold text-2xl tracking-tighter text-white">
-                <span className="text-secondary">NIGHT</span>RACCON
+              <div className="flex items-center gap-2 font-bold text-2xl tracking-tighter text-white">
+                 <img src={logoImage} alt="NIGHTRACCON" className="h-10 w-10 object-contain rounded-sm border border-white/10" />
+                <span><span className="text-secondary">NIGHT</span>RACCON</span>
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Distribuidor mayorista líder en equipamiento de seguridad para motociclistas. Certificación europea y stock permanente.
