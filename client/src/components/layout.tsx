@@ -21,7 +21,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           {/* Logo */}
           <Link href="/">
             <a className="flex items-center gap-2 font-bold text-xl md:text-2xl tracking-tighter text-primary">
-              <span className="text-secondary">MOTO</span>PRO
+              <span className="text-secondary">NIGHT</span>RACCON
             </a>
           </Link>
 
@@ -98,7 +98,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             {/* Brand */}
             <div className="space-y-4">
               <div className="font-bold text-2xl tracking-tighter text-white">
-                <span className="text-secondary">MOTO</span>PRO
+                <span className="text-secondary">NIGHT</span>RACCON
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Distribuidor mayorista líder en equipamiento de seguridad para motociclistas. Certificación europea y stock permanente.
@@ -134,7 +134,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail size={18} className="text-secondary shrink-0" />
-                  <span>ventas@motopro.com</span>
+                  <span>ventas@nightraccon.com</span>
                 </li>
               </ul>
             </div>
@@ -152,7 +152,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
           
           <div className="border-t border-white/10 mt-12 pt-8 text-center text-xs text-muted-foreground">
-            © {new Date().getFullYear()} MotoPro B2B. Todos los derechos reservados. Venta exclusiva a distribudores.
+            © {new Date().getFullYear()} NIGHTRACCON B2B. Todos los derechos reservados. Venta exclusiva a distribudores.
           </div>
         </div>
       </footer>
